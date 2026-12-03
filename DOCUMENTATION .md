@@ -132,21 +132,16 @@ Smart-Cap/
 │   └── send_audio_test.py
 │
 ├── docs/
-│   ├── DOCUMENTATION.md
-│   └── images/
-│
-└── archive/
+   ├── DOCUMENTATION.md
+   └── images/
+
 ```
 
 ### 4.1 Important file placement note
 
 The Raspberry Pi-side program used to start the camera, receive mode/audio data, and play audio must also be included in the repository. In the development setup this program has been referred to as `smartcap_pi.py`.
 
-**Before publishing the repository, verify the final working Pi-side script and add it to `src/` (or a clearly named `raspberry_pi/` directory).** It was not present in the laptop-side file listing used to prepare this documentation. Do not substitute an old or experimental script.
 
-The `archive/` directory is for older backup scripts only. They are not used to run the final system.
-
----
 
 ## 5. Network Configuration
 
