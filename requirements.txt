@@ -1,0 +1,13 @@
+
+# Computer Vision
+numpy
+opencv-python
+
+# Object Detection
+ultralytics
+
+# Optical Character Recognition
+paddleocr
+
+# Text-to-Speech
+piper-tts

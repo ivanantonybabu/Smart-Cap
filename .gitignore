@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+ai-env/
+ocr-env/
+venv/
+.venv/
+
+# AI models
+*.pt
+*.onnx
+*.onnx.json
+
+# Generated audio
+*.wav
+*.mp3
+
+# Generated output
+runs/
+outputs/
+*.log
+
+# Local configuration
+.env
+config.local.py
+
+# OS files
+.DS_Store
